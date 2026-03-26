@@ -84,6 +84,7 @@ Feel free to share this list with others!
 
 ## Ice Hockey
 - "Deep Reinforcement Learning in Ice Hockey for Context-Aware Player Evaluation", IJCAI, 2018 (*Simon Fraser University*). [[Paper](https://dl.acm.org/doi/10.5555/3304222.3304246)]
+- PuckCast: NHL Prediction & Analytics Platform — daily game predictions, power rankings, and team breakdowns using an ensemble model (63%+ accuracy across 140+ features). [[Website](https://puckcast.ai)] [[Blog](https://puckcast.ai/blog)]
 
 [[Back to Overview](#overview)]
 
@@ -116,3 +117,4 @@ If you find this repository useful, please consider citing this list:
 ```
 
 ---
+
